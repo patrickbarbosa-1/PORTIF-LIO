@@ -105,7 +105,7 @@ body{
     color: var(--cor-secudaria);
     font-family: var(--font-secundaria);
 }
-.apresentacao__links__link:hover{
+.apresentacao__links__navegacao:hover{
     background-color: var(--cor-houver);
      font-size: 1.5rem;
      
@@ -129,12 +129,11 @@ body{
 }
 @media (max-width: 1000px) {
     .cabecalho{
-        padding: 6% ;
-          gap: 0px;
+        padding: 6%;
      }
      .cabecalho_menu {
         justify-content:center;
-        gap: 20px;
+        gap: 5px;
      }
     .apresentacao {
          flex-direction: column-reverse;
